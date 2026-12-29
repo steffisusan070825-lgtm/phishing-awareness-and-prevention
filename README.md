@@ -24,13 +24,15 @@ The objectives of this project are to:
 
 ## Repository Contents
 
-| Publication | Description |
-|---|---|
-| Phishing Fundamentals | Introduction to phishing and human-centred security risks |
-| Phishing Warning Signs | Recognising suspicious digital communications |
-| Phishing Prevention | Individual and technical protective measures |
-| Organisational Defences | Security processes and layered defensive approaches |
-| Incident Response | Responding to suspected phishing incidents |
+| Publication | Description | Status |
+| --- | --- | --- |
+| [Phishing Fundamentals](phishing-fundamentals.md) | Introduction to phishing and human-centred security risks | Published |
+| Phishing Warning Signs | Recognising suspicious digital communications | Coming soon |
+| Phishing Prevention | Individual and technical protective measures | Coming soon |
+| Organisational Defences | Security processes and layered defensive approaches | Coming soon |
+| Incident Response | Responding to suspected phishing incidents | Coming soon |
+
+The publications will be added and updated as the repository develops.
 
 The publications will be added and updated as the repository develops.
 
