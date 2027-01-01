@@ -28,7 +28,7 @@ The objectives of this project are to:
 | --- | --- | --- |
 | [Phishing Fundamentals](phishing-fundamentals.md) | Introduction to phishing and human-centred security risks | Published |
 | [Phishing Warning Signs](phishing-warning-signs.md) | Recognising suspicious digital communications | Published |
-| Phishing Prevention | Individual and technical protective measures | Coming soon |
+| [Phishing Prevention](phishing-prevention.md)| Individual and technical protective measures | Published |
 | Organisational Defences | Security processes and layered defensive approaches | Coming soon |
 | Incident Response | Responding to suspected phishing incidents | Coming soon |
 
