@@ -34,8 +34,6 @@ The objectives of this project are to:
 
 The publications will be added and updated as the repository develops.
 
-The publications will be added and updated as the repository develops.
-
 ## Areas of Study
 
 ### Phishing Awareness
